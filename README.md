@@ -2,11 +2,9 @@
 
 Aplicación web **full stack** para explorar, buscar y reservar tours por Latinoamérica, con un panel de administración para gestionar tours y usuarios.
 
-![Pantalla de inicio](docs/home.png)
-
-> 🎥 **Video demo:** [ver demo](https://github.com/user-attachments/assets/84811a01-5689-4d94-8e4a-186646721403)
-
----
+## 🎬 Demo
+[![Ver demo en video](docs/demo.png)](https://youtu.be/GvRmvKIhRWs)
+> 🎥 **Video demo:** [ver demo](https://youtu.be/GvRmvKIhRWs)
 
 ## ✨ Qué puede hacer
 
